@@ -72,7 +72,7 @@ Seven standalone Sora prompt concepts were created around grocery-store entry, s
 > Call me to see a store near you and reach twenty five thousand locals a day.
 
 **Historical contact / signature:**
-- 831-905-0458
+- Historical contact number omitted from this public archive; retrieve from an approved source if the campaign is revived.
 - @Calitoy | Cartvertising by IndoorMedia
 
 **Review before reuse:** Verify the contact number, employer/partner relationship, audience-reach claim, and current offer before publication. Keep this material in the legacy/client category.
