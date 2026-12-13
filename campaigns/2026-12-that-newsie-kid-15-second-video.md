@@ -60,3 +60,16 @@ If using That Newsie Kid, reuse the proposed brand and offer from the launch bri
 - Groas generate-video and create-brand tool documentation, read December 10, 2026. Source for draft requirements, render pricing and brand-creation behavior.
 
 The storyboard, voice-over and production direction above are original creative proposals, not statements that these shots or a finished video already exist.
+
+## Claims review
+
+| Claim used in copy | State | Evidence / scope | Publication treatment |
+|---|---|---|---|
+| The story follows Alex Whitmore | VERIFIED_SOURCE | Saved paperback cover synopsis in ChatGPT Library; source referenced in launch brief | Confirm advertised edition matches synopsis |
+| Newspapers carry tomorrow's headlines | VERIFIED_SOURCE | Saved paperback cover synopsis; story premise | Use only if selected retail edition matches |
+| Alex attempts to change events he reads about | VERIFIED_SOURCE | Saved paperback cover synopsis; plot summary | Do not invent specific events or outcomes absent from synopsis |
+| Willowbrook is the story setting | VERIFIED_SOURCE | Saved paperback cover synopsis | Confirm exact setting against advertised edition |
+| Book is currently available at a specific price or format | NOT_VERIFIED | Exact ASIN, live edition, price, buyability and delivery options not verified in source brief | Do not include price, format availability or buy-now claims until checked |
+| Book is a bestseller, award winner, or highly rated | NOT_VERIFIED | No verified sales rank, awards, reviews or ratings in source brief | Do not use until reliable evidence is supplied |
+
+**Gate:** Draft only. Story claims are supported by the saved synopsis, but the live retail edition and destination remain unverified. Do not publish until the exact product page, edition, cover, availability, and purchase link are checked.
